@@ -8,6 +8,10 @@
 - 📱 Mobile apps with **React Native / Expo**: [Prizebond-Tracker Pakistan is live on Google Play](https://play.google.com/store/apps/details?id=com.anchorsofts.prizebondtracker)
 - 🎓 Lecturer at **FAST-NUCES**; former Technical Content Engineer at **Educative (USA)**; C++/Python tutor on Preply
 
+### Open-source AI projects
+- **[agentic-rag-assistant](https://github.com/RoyButt/agentic-rag-assistant)**: agentic RAG with Claude tool use and verified citations
+- **[llm-eval-harness](https://github.com/RoyButt/llm-eval-harness)**: prompt A/B testing with rule checks + LLM-as-judge
+
 ### Featured work
 Most of my work lives in private client repos. See **[my portfolio](https://github.com/RoyButt/portfolio)** for what I built, how, and demo videos.
 
